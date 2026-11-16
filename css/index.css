@@ -353,6 +353,9 @@ Grille des cartes — mobile first
     overflow: hidden;
 }
 
+.nowrap{
+    white-space: nowrap;
+} 
 
 /****************************************************************************************/
 /* III La Div avec la photo et le texte "qui suis-je" sur la page — mobile               */

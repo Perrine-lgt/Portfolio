@@ -147,6 +147,10 @@ h1 {
     font-weight: bold;
 }
 
+.nowrap{
+    white-space: nowrap;
+} 
+
 
 /* ==========================================================================
    6. GRILLE DE PROJETS — mobile first

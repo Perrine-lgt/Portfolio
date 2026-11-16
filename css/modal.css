@@ -38,44 +38,6 @@
     transform: scale(1.05);
 }
 
-/* --- Variantes de taille --- */
-/*.gallery__img--large {
-    width: min(700px, 90vw) !important;
-    aspect-ratio: unset !important;
-    object-fit: contain !important;
-}
-
-.gallery__img--medium {
-    width: min(340px, 42vw) !important;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-}
-
-.gallery__img--square {
-    width: min(400px, 80vw) !important;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-}
-
-.gallery__img--portrait {
-    width: 200px !important;
-    aspect-ratio: unset !important;
-    object-fit: cover;
-}
-
-.gallery__img--rectangle {
-    width: min(700px, 90vw) !important;
-    aspect-ratio: 16/9 !important;
-    object-fit: cover;
-}
-
-.gallery__img--photoshop {
-    width: 350px !important;
-    height: 460px !important;
-    object-fit: cover;
-}
-*/
-
 /* ==========================================================================
    2. VIDÉOS
    ========================================================================== */

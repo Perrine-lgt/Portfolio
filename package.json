@@ -1,0 +1,26 @@
+{
+  "name": "portfolio_perrine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Perrine-lgt/Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Perrine-lgt/Portfolio/issues"
+  },
+  "homepage": "https://github.com/Perrine-lgt/Portfolio#readme",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+  
+}
